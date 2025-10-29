@@ -1,0 +1,7 @@
+{
+  "name": "PMapp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
